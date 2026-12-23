@@ -1,1 +1,3 @@
-# bescheid-backendDieses Backend laesst Bescheidtexte von Mistral auswerten.
+# bescheid-backend
+
+Dieses Backend laesst Bescheidtexte von Mistral auswerten.
