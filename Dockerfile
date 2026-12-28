@@ -1,4 +1,4 @@
-FROM node:22-slim
+FROM node:99-gibtsnicht
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
