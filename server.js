@@ -12,3 +12,7 @@ app.listen(3000, () => {
 app.get("/hallo", (req, res) => {
   res.json({ nachricht: "Hallo von Artjom" });
 });
+
+app.get("/hallo/:name", (req, res) => {
+  res.json({ nachricht: "Hallo " + req.params.name });
+});
